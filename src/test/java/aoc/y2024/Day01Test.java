@@ -45,14 +45,12 @@ class Day01Test {
   }
 
   @Test
-  @Disabled("Falta la respuesta esperada del ejemplo")
   void partOneSolvesTheExample() {
-    assertEquals("RESPUESTA_ESPERADA", solution.partOne(example()).toString());
+    assertEquals("11", solution.partOne(example()).toString());
   }
 
   @Test
-  @Disabled("Falta la respuesta esperada del ejemplo")
   void partTwoSolvesTheExample() {
-    assertEquals("RESPUESTA_ESPERADA", solution.partTwo(example()).toString());
+    assertEquals("31", solution.partTwo(example()).toString());
   }
 }
