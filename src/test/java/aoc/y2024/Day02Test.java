@@ -19,7 +19,6 @@ import static org.junit.jupiter.api.Assumptions.assumeTrue;
 import aoc.common.InputLoader;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -45,14 +44,12 @@ class Day02Test {
   }
 
   @Test
-  @Disabled("Falta la respuesta esperada del ejemplo")
   void partOneSolvesTheExample() {
-    assertEquals("RESPUESTA_ESPERADA", solution.partOne(example()).toString());
+    assertEquals("2", solution.partOne(example()).toString());
   }
 
   @Test
-  @Disabled("Falta la respuesta esperada del ejemplo")
   void partTwoSolvesTheExample() {
-    assertEquals("RESPUESTA_ESPERADA", solution.partTwo(example()).toString());
+    assertEquals("4", solution.partTwo(example()).toString());
   }
 }
