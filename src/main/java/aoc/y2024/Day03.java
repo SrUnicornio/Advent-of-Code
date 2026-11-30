@@ -1,11 +1,22 @@
+/**
+ * Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Grado en Ingeniería Informática
+ * Práctica personal de Java: Advent of Code 2024
+ *
+ * @file Day03.java
+ * @author Álvaro Pérez Ramos - alu0101574042@ull.edu.es
+ * @date 30/11/2026
+ * @brief Día 3: Mull It Over. Solución de las dos partes.
+ * @see https://adventofcode.com/2024/day/3
+ */
+
 package aoc.y2024;
 
 import aoc.common.Solution;
 
 /**
- * Advent of Code 2024, día 3.
- *
- * @see <a href="https://adventofcode.com/2024/day/3">Enunciado</a>
+ * Solución del día 3 de Advent of Code 2024: Mull It Over.
  */
 public class Day03 implements Solution {
 

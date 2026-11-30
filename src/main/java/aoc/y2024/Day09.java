@@ -1,11 +1,22 @@
+/**
+ * Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Grado en Ingeniería Informática
+ * Práctica personal de Java: Advent of Code 2024
+ *
+ * @file Day09.java
+ * @author Álvaro Pérez Ramos - alu0101574042@ull.edu.es
+ * @date 30/11/2026
+ * @brief Día 9: Disk Fragmenter. Solución de las dos partes.
+ * @see https://adventofcode.com/2024/day/9
+ */
+
 package aoc.y2024;
 
 import aoc.common.Solution;
 
 /**
- * Advent of Code 2024, día 9.
- *
- * @see <a href="https://adventofcode.com/2024/day/9">Enunciado</a>
+ * Solución del día 9 de Advent of Code 2024: Disk Fragmenter.
  */
 public class Day09 implements Solution {
 

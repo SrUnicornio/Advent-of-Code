@@ -3,16 +3,16 @@
 # Crea el esqueleto de un día de Advent of Code: la clase de la solución, su test
 # y la carpeta para el input. No sobrescribe nada que ya exista.
 #
-# Uso: scripts/nuevo-dia.sh <AÑO> <DÍA>
-# Ejemplo: scripts/nuevo-dia.sh 2024 1
+# Uso: scripts/nuevo-dia.sh <AÑO> <DÍA> ["Título del día"]
+# Ejemplo: scripts/nuevo-dia.sh 2024 1 "Historian Hysteria"
 #   -> src/main/java/aoc/y2024/Day01.java
 #   -> src/test/java/aoc/y2024/Day01Test.java
 #   -> inputs/2024/ (aquí guardas day01.txt y day01-example.txt, que git ignora)
 
 set -euo pipefail
 
-if [[ $# -ne 2 ]]; then
-  echo "Uso: $0 <AÑO> <DÍA>" >&2
+if [[ $# -lt 2 || $# -gt 3 ]]; then
+  echo "Uso: $0 <AÑO> <DÍA> [\"Título del día\"]" >&2
   exit 1
 fi
 
@@ -23,6 +23,28 @@ if (( day_number < 1 || day_number > 25 )); then
   exit 1
 fi
 day="$(printf '%02d' "$day_number")"
+title="${3:-Título del día}"
+today="$(date +%d/%m/%Y)"
+
+# Cabecera común a la solución y al test, con el estilo de las prácticas de la ULL.
+# Recibe el nombre del fichero y la descripción breve.
+header() {
+  cat <<HEADER
+/**
+ * Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Grado en Ingeniería Informática
+ * Práctica personal de Java: Advent of Code ${year}
+ *
+ * @file $1
+ * @author Álvaro Pérez Ramos - alu0101574042@ull.edu.es
+ * @date ${today}
+ * @brief $2
+ * @see https://adventofcode.com/${year}/day/${day_number}
+ */
+
+HEADER
+}
 
 project_root="$(cd "$(dirname "$0")/.." && pwd)"
 package_path="aoc/y${year}"
@@ -34,15 +56,14 @@ mkdir -p "$(dirname "$solution_file")" "$(dirname "$test_file")" "${project_root
 if [[ -e "$solution_file" ]]; then
   echo "Ya existe ${solution_file#"$project_root"/}, no lo toco"
 else
-  cat > "$solution_file" <<EOF
+  header "Day${day}.java" "Día ${day_number}: ${title}. Solución de las dos partes." > "$solution_file"
+  cat >> "$solution_file" <<EOF
 package aoc.y${year};
 
 import aoc.common.Solution;
 
 /**
- * Advent of Code ${year}, día ${day_number}.
- *
- * @see <a href="https://adventofcode.com/${year}/day/${day_number}">Enunciado</a>
+ * Solución del día ${day_number} de Advent of Code ${year}: ${title}.
  */
 public class Day${day} implements Solution {
 
@@ -63,7 +84,8 @@ fi
 if [[ -e "$test_file" ]]; then
   echo "Ya existe ${test_file#"$project_root"/}, no lo toco"
 else
-  cat > "$test_file" <<EOF
+  header "Day${day}Test.java" "Día ${day_number}: ${title}. Tests con el ejemplo del enunciado." > "$test_file"
+  cat >> "$test_file" <<EOF
 package aoc.y${year};
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

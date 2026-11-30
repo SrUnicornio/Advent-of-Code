@@ -30,10 +30,10 @@ inputs/                    Inputs y ejemplos (ignorada por git)
 **Crear un día** (cualquier año):
 
 ```bash
-scripts/nuevo-dia.sh 2024 13
+scripts/nuevo-dia.sh 2024 13 "Claw Contraption"
 ```
 
-Crea `aoc/y2024/Day13.java` y su test, y la carpeta `inputs/2024/`. No sobrescribe nada que ya exista.
+Crea `aoc/y2024/Day13.java` y su test con la cabecera de las prácticas, y la carpeta `inputs/2024/`. El título es opcional. No sobrescribe nada que ya exista.
 
 **Guardar el input y el ejemplo:**
 

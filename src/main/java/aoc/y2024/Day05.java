@@ -1,11 +1,22 @@
+/**
+ * Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Grado en Ingeniería Informática
+ * Práctica personal de Java: Advent of Code 2024
+ *
+ * @file Day05.java
+ * @author Álvaro Pérez Ramos - alu0101574042@ull.edu.es
+ * @date 30/11/2026
+ * @brief Día 5: Print Queue. Solución de las dos partes.
+ * @see https://adventofcode.com/2024/day/5
+ */
+
 package aoc.y2024;
 
 import aoc.common.Solution;
 
 /**
- * Advent of Code 2024, día 5.
- *
- * @see <a href="https://adventofcode.com/2024/day/5">Enunciado</a>
+ * Solución del día 5 de Advent of Code 2024: Print Queue.
  */
 public class Day05 implements Solution {
 

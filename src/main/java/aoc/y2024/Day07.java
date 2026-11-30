@@ -1,11 +1,22 @@
+/**
+ * Universidad de La Laguna
+ * Escuela Superior de Ingeniería y Tecnología
+ * Grado en Ingeniería Informática
+ * Práctica personal de Java: Advent of Code 2024
+ *
+ * @file Day07.java
+ * @author Álvaro Pérez Ramos - alu0101574042@ull.edu.es
+ * @date 30/11/2026
+ * @brief Día 7: Bridge Repair. Solución de las dos partes.
+ * @see https://adventofcode.com/2024/day/7
+ */
+
 package aoc.y2024;
 
 import aoc.common.Solution;
 
 /**
- * Advent of Code 2024, día 7.
- *
- * @see <a href="https://adventofcode.com/2024/day/7">Enunciado</a>
+ * Solución del día 7 de Advent of Code 2024: Bridge Repair.
  */
 public class Day07 implements Solution {
 
