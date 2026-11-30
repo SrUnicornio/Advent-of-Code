@@ -26,6 +26,13 @@
 
   <build>
     <plugins>
+      <!-- Versión fijada: la que trae por defecto Maven 3.8 (3.1) ignora maven.compiler.release
+           y compila para Java 5 -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+      </plugin>
       <!-- Ejecuta los tests de JUnit 5 con mvn test -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
