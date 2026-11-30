@@ -7,7 +7,7 @@ Empiezo por 2024, que ya resolv√≠ en C++, para centrarme en escribir Java idiom√
 ## Requisitos
 
 - JDK 21
-- Maven 3.9 o superior
+- Maven 3.6.3 o superior
 
 ## Estructura
 
