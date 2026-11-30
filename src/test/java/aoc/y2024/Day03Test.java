@@ -19,15 +19,19 @@ import static org.junit.jupiter.api.Assumptions.assumeTrue;
 import aoc.common.InputLoader;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 /**
  * Tests del día 3 de 2024 con el ejemplo del enunciado.
  *
- * <p>El ejemplo se lee de {@code inputs/2024/day03-example.txt}, que git ignora, para
- * no publicar texto de Advent of Code. Si el fichero no existe, los tests se saltan.
- * Pon las respuestas esperadas del enunciado y quita el {@code @Disabled}.</p>
+ * <p>
+ * El ejemplo se lee de {@code inputs/2024/day03-example.txt}, que git ignora,
+ * para
+ * no publicar texto de Advent of Code. Si el fichero no existe, los tests se
+ * saltan.
+ * Se usa el ejemplo de la parte 2, que con las reglas de la parte 1 da el mismo
+ * resultado que el ejemplo de la parte 1.
+ * </p>
  */
 class Day03Test {
 
@@ -45,14 +49,12 @@ class Day03Test {
   }
 
   @Test
-  @Disabled("Falta la respuesta esperada del ejemplo")
   void partOneSolvesTheExample() {
-    assertEquals("RESPUESTA_ESPERADA", solution.partOne(example()).toString());
+    assertEquals("161", solution.partOne(example()).toString());
   }
 
   @Test
-  @Disabled("Falta la respuesta esperada del ejemplo")
   void partTwoSolvesTheExample() {
-    assertEquals("RESPUESTA_ESPERADA", solution.partTwo(example()).toString());
+    assertEquals("48", solution.partTwo(example()).toString());
   }
 }
