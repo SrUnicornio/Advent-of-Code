@@ -19,15 +19,17 @@ import static org.junit.jupiter.api.Assumptions.assumeTrue;
 import aoc.common.InputLoader;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 /**
  * Tests del día 1 de 2024 con el ejemplo del enunciado.
  *
- * <p>El ejemplo se lee de {@code inputs/2024/day01-example.txt}, que git ignora, para
- * no publicar texto de Advent of Code. Si el fichero no existe, los tests se saltan.
- * Pon las respuestas esperadas del enunciado y quita el {@code @Disabled}.</p>
+ * <p>
+ * El ejemplo se lee de {@code inputs/2024/day01-example.txt}, que git ignora,
+ * para
+ * no publicar texto de Advent of Code. Si el fichero no existe, los tests se
+ * saltan.
+ * </p>
  */
 class Day01Test {
 

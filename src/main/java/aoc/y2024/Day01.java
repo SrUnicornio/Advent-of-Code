@@ -15,7 +15,7 @@ package aoc.y2024;
 
 import aoc.common.Solution;
 import java.util.ArrayList;
-import java.util.Collections;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
@@ -47,8 +47,8 @@ public class Day01 implements Solution {
     Columns columns = parseColumns(input);
     List<Integer> left = new ArrayList<>(columns.left());
     List<Integer> right = new ArrayList<>(columns.right());
-    Collections.sort(left);
-    Collections.sort(right);
+    left.sort(Comparator.naturalOrder());
+    right.sort(Comparator.naturalOrder());
     long totalDistance = 0;
     for (int i = 0; i < left.size(); i++) {
       totalDistance += Math.abs((long) left.get(i) - right.get(i));
