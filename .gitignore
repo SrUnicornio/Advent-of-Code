@@ -1,0 +1,11 @@
+# Compilación de Maven
+target/
+
+# Inputs personales de Advent of Code: no se publican (lo pide el propio AoC)
+inputs/
+
+# Editores y sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
